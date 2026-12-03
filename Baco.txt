@@ -1,0 +1,23 @@
+0|(...)
+13000|Mon amour, meu bem, ma femme\nPrometa nunca me largar
+20000|Mon amour, meu bem, ma femme\nTudo que eu amo sempre me abandona
+26000|Qual o idioma do amor? Por favor\nPreciso urgente de alguém para traduzir
+33000|Avise para o querubim não trazer\nFlechas pra essa briga de arma
+40000|Mon amour, meu bem, ma femme\nNada, nada é suficiente pra você
+49000|Cê tem o melhor e memo assim reclama
+51000|Quando você vê o Sol passeando pela janela dos quartos\nEstá perto de acabar, o suor pedindo o fim
+62000|Quero um sorriso pra mim, flores que não vou enviar\nBorboletas vão dançar tango em seu estômago
+66000|Minha escuridão transforma o seu corpo em anônimo\nÉ tão feio reclamar de boca cheia\nMulher, você já foi mais educada
+77000|Mon amour, meu bem, ma femme\nPrometa nunca me largar
+85000|Mon amour, meu bem, ma femme\nTudo que eu amo sempre me abandona
+91000|Tanto pra falar, vai me fazer bem\nUm farol reluzente no mar, verão no Pará
+102000|Você sentiu, eu também mudei\nSe eu te vejo, o meu sonho é cantar
+110000|Vou te cultuar sem mais ninguém\nTodo carinho que eu guardei só pra te dar
+120000|Foi tanto tempo pra testar o meu poder\nSe segurando só pra quando te encontrar
+128000|É que eu tava em outra e não podia te dizer\nAgora não tem mais ninguém pra me parar
+130000|Agora eu posso finalmente ter você\nAgora mesmo a gente vai se encontrar\nE eu vou ver se isso vai bem
+142000|Mon amour, meu bem, ma femme\nPrometa nunca me largar
+148000|Mon amour, meu bem, ma femme\nTudo que eu amo sempre me abandona
+155000|(Mon amour, meu bem, ma femme)\n(Mon amour, meu bem, ma femme)\n(Mon amour, meu bem, ma femme)\n(Prometa nunca me largar)\n(Tudo que eu amo sempre me abandona)
+166000| (...)
+246000| (...)
